@@ -4,6 +4,7 @@ import pytest
 from nihongo_agent.azure_config import wait_until_ready
 from nihongo_agent.azure_notes import CosmosNotesIndex
 from nihongo_agent.notes import NotesIndex
+from nihongo_agent import notes_backend
 from nihongo_agent.notes_backend import make_notes_index
 
 
@@ -38,15 +39,32 @@ def test_cosmos_backend_explains_what_to_run(count, message):
 
 def test_local_backend_is_default(monkeypatch, tmp_path):
     monkeypatch.delenv("NOTES_BACKEND", raising=False)
+    monkeypatch.delenv("NOTES_DIR", raising=False)
     (tmp_path / "a.md").write_text("# Titolo\n\ntesto", encoding="utf-8")
-    original = NotesIndex.load_or_build.__func__
-    monkeypatch.setattr(NotesIndex, "load_or_build", classmethod(
-        lambda cls, embed, model: original(cls, embed, model, folder=tmp_path,
-                                           path=tmp_path / "idx.json")))
+    monkeypatch.setattr(notes_backend, "NOTES_DIR", tmp_path)            # mai i veri notes/
+    monkeypatch.setattr(notes_backend, "INDEX_PATH", tmp_path / "idx.json")
     index, description = make_notes_index(fake_embed, "m")
     assert isinstance(index, NotesIndex)
-    assert description.startswith("locale, 1 pezzi")
+    assert description.startswith(f"locale {tmp_path.name}/, 1 pezzi")
+    assert (tmp_path / "idx.json").exists()
 
+
+def test_notes_dir_uses_its_own_cache(monkeypatch, tmp_path):
+    demo = tmp_path / "demo_notes"
+    demo.mkdir()
+    monkeypatch.setattr(notes_backend, "INDEX_PATH", tmp_path / "data" / "notes_index.json")
+    folder, cache = notes_backend.notes_paths(str(demo))
+    assert folder == demo and cache.name == "notes_index_demo_notes.json"  # non tocca la cache privata
+
+
+def test_notes_dir_missing_is_a_clear_error(tmp_path):
+    with pytest.raises(RuntimeError, match="non esiste"):
+        notes_backend.notes_paths(str(tmp_path / "manca"))
+
+
+def test_demo_notes_are_in_the_repo():
+    folder, _ = notes_backend.notes_paths("demo_notes")
+    assert any(folder.glob("*.md")), "servono appunti dimostrativi per il servizio pubblico"
 
 def test_unknown_backend():
     with pytest.raises(ValueError, match="non valido"):

@@ -24,3 +24,17 @@ def test_compose_takes_secrets_from_env_file_not_from_the_file_itself():
     compose = (ROOT / "compose.yaml").read_text(encoding="utf-8")
     assert "env_file: .env" in compose
     assert "GEMINI_API_KEY:" not in compose and "GEMINI_API_KEY=" not in compose
+
+
+
+def test_image_starts_the_http_service_and_compose_keeps_the_cli():
+    dockerfile = lines("Dockerfile")
+    assert 'CMD ["python", "-m", "nihongo_agent.api"]' in dockerfile
+    assert any("HOST=0.0.0.0" in line for line in dockerfile)        # Render: bind su 0.0.0.0
+    assert 'command: ["python", "chat_v1.py"]' in (ROOT / "compose.yaml").read_text(encoding="utf-8")
+
+
+def test_dictionary_is_pinned_and_demo_notes_are_not_ignored():
+    dockerfile = lines("Dockerfile")
+    assert "RUN python scripts/fetch_jmdict.py --pinned --slim" in dockerfile
+    assert "demo_notes/" not in set(lines(".dockerignore"))          # devono entrare nell'immagine

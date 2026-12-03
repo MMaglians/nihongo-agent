@@ -24,6 +24,7 @@ services:
   nihongo:
     build: .
     image: nihongo-agent:dev
+    command: ["python", "chat_v1.py"]   # l'immagine avvia il servizio HTTP; qui serve la chat CLI
     env_file: .env          # GEMINI_API_KEY e le altre impostazioni, lette all'avvio (non nell'immagine)
     environment:            # vincono sul .env: dentro la rete di Docker gli host sono i nomi dei servizi
       NOTES_BACKEND: cosmos
