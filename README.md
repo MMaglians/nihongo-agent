@@ -120,7 +120,7 @@ assumptions, sources and recommendations in [docs/COSTS.md](docs/COSTS.md)):
 
 **Deployed on Render (free tier); architecture designed for Azure Container Apps, AI Search, Cosmos DB for NoSQL, Blob Storage and Key Vault, tested locally with emulators (not deployed on Azure).** Key Vault is covered by unit tests only.
 
-Demo video (about one minute, no voice: dictionary lookup, conversation memory, demo notes, a prompt injection rejected with 400, the request log line):
+Demo video (about three minutes, no voice: dictionary lookup, conversation memory, demo notes, a prompt injection rejected with 400, the request log line):
 
 TODO_VIDEO
 
