@@ -122,3 +122,52 @@ every price has a source and a date and every assumption is marked as measured o
 code refuses to run with a missing price. Why: prices change and some were read from secondary
 sources; the reader can check and update them without touching code, and a sensitivity run shows
 which assumptions matter.
+
+## 24. Structured JSON logs, minimized
+Decision: with `LOG_JSON=1` every request writes one JSON line (`"msg": "request"`) with request id,
+latency, model time, number of model calls, token counts, estimated cost, route and tool outcomes;
+no message text, no notes, secrets redacted. Why: p50/p95 latency and cost per request can be
+computed from the logs alone (`scripts/summarize_logs.py`), and the logs of a public demo hold no
+personal data. Consequence: a wrong answer cannot be debugged from the logs; the request id
+returned to the client links a report to its log line.
+
+## 25. Render Free for the demo, Azure designed only
+Decision: the same image runs as a Render Free web service, deployed manually from the public repo;
+the Azure architecture (Container Apps, AI Search or Cosmos DB, Blob Storage, Key Vault) stays
+designed and costed. Why: zero budget and no payment card; Render runs the image unchanged, so the
+Azure design is still valid. Declared limits: spin-down after 15 minutes idle (cold start of 27.8 s
+measured), disk reset on every deploy, 512 MB of RAM, one instance. Consequence: good for a demo, not
+for real users.
+
+## 26. Conversation memory in the process
+Decision: conversation memory stays in the process; the client keeps the `thread_id` and sends it
+back. Why: a demo needs short conversations, and a database would add cost and a service to run.
+Consequence: memory is lost on restart or spin-down; persistent memory would go to Cosmos DB in the
+Azure design.
+
+## 27. Access token, rate limit and input limits
+Decision: `/chat` checks, in this order, the access token (constant-time comparison; the service
+does not start without it), a rate limit of 10 requests per minute (429 with `Retry-After`), the
+input length (413 above 1,000 characters, 422 if empty), the injection filter, then runs the agent
+under a lock. Why: cheap checks first, so a rejected request never reaches the model and the free
+quota is protected. Consequence: limits are per process and in memory; they reset on restart and
+would need a shared store with more than one instance.
+
+## 28. Heuristic prompt injection filter
+Decision: three regular-expression rules (ignore the instructions, reveal the system prompt, change
+role) reject a message with 400 and log the rule name; Gemini safety settings are set explicitly.
+Why: obvious attempts are stopped before the model at zero cost. Consequence: it is a heuristic,
+not a security boundary; the agent's tools are read-only, which limits the damage of an injection
+that passes.
+
+## 29. Pinned, slim dictionary
+Decision: the dictionary is downloaded from a fixed JMdict release with a SHA-256 checksum and saved
+without the fields the agent does not use (384 MB to 238 MB). Why: the same input on every build,
+and a file that fits in the 512 MB of the hosted service. Consequence: new dictionary entries arrive
+only when I update the pinned release.
+
+## 30. Public demo notes, private real notes
+Decision: the hosted service reads `demo_notes/` (short notes written for the demo, in the repo);
+my handwritten notes stay in `notes/`, ignored by Git. Why: a public service must not expose
+personal material. Consequence: answers about notes on the hosted service show the mechanism, not my
+real notebook.
