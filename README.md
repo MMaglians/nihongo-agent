@@ -122,9 +122,9 @@ assumptions, sources and recommendations in [docs/COSTS.md](docs/COSTS.md)):
 
 Demo video (about three minutes, no voice: dictionary lookup, conversation memory, demo notes, a prompt injection rejected with 400, the request log line):
 
-TODO_VIDEO
+https://github.com/user-attachments/assets/cd1a9b02-95c9-4e96-b745-234af1c2ff7c
 
-The service is TODO_LIVE.
+The service was deleted after the measurements of 2026-12-04; the video shows it running.
 
 ```mermaid
 flowchart LR
