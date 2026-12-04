@@ -10,6 +10,16 @@ import numpy as np
 
 MIN_RELIABLE_N = 20  # sotto questa soglia il p95 è quasi il massimo: lo diciamo nel report
 
+def _parse_json_line(line: str) -> dict | None:
+    """Legge una riga JSON, anche se preceduta da un prefisso (ora e istanza copiate dai log di Render)."""
+    start = line.find("{")
+    if start < 0:
+        return None
+    try:
+        row = json.loads(line[start:])
+    except json.JSONDecodeError:
+        return None
+    return row if isinstance(row, dict) else None
 
 def load_requests(paths: list[Path]) -> tuple[list[dict], int]:
     rows, skipped = [], 0
@@ -17,15 +27,20 @@ def load_requests(paths: list[Path]) -> tuple[list[dict], int]:
         for line in Path(path).read_text(encoding="utf-8", errors="replace").splitlines():
             line = line.strip().lstrip("\ufeff")  # PowerShell può aggiungere il BOM
             if not line:
-                continue
-            try:
-                row = json.loads(line)
-            except json.JSONDecodeError:
+                continue 
+            row = _parse_json_line(line)
+            if row is None:
                 skipped += 1
                 continue
-            if isinstance(row, dict) and row.get("msg") == "request":
+            if row.get("msg") == "request":
                 rows.append(row)
     return rows, skipped
+
+def filter_since(rows: list[dict], since: str | None) -> list[dict]:
+    """Tiene le richieste con "time" >= since (UTC, formato ISO: 2026-12-04T09:41:07)."""
+    if not since:
+        return rows
+    return [r for r in rows if str(r.get("time", "")) >= since]
 
 
 def summarize(rows: list[dict]) -> dict:

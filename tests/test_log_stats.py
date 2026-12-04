@@ -3,8 +3,7 @@ import json
 
 import pytest
 
-from nihongo_agent.log_stats import load_requests, summarize, to_markdown
-
+from nihongo_agent.log_stats import filter_since, load_requests, summarize, to_markdown
 
 def request(latency, cost=0.0001, status="ok", tools=()):
     return {"msg": "request", "status": status, "latency_ms": latency, "llm_ms": latency - 100,
@@ -47,3 +46,19 @@ def test_missing_price_is_not_counted_as_zero():
 def test_no_request_lines_raises():
     with pytest.raises(ValueError):
         summarize([])
+        
+
+def test_load_accepts_prefix_copied_from_render(tmp_path):
+    path = tmp_path / "render.jsonl"
+    line = json.dumps(request(1500))
+    path.write_text(f"11:24:03 [srv-abc12-xyz] {line}\nsolo testo\n{line}\n", encoding="utf-8")
+    rows, skipped = load_requests([path])
+    assert len(rows) == 2 and skipped == 1
+
+
+def test_filter_since_keeps_only_later_requests():
+    rows = [{"time": "2026-12-04T09:40:59+00:00"}, {"time": "2026-12-04T09:41:07+00:00"},
+            {"time": "2026-12-04T10:02:13+00:00"}, {"msg": "request"}]
+    kept = filter_since(rows, "2026-12-04T09:41:07")
+    assert [r.get("time") for r in kept] == ["2026-12-04T09:41:07+00:00", "2026-12-04T10:02:13+00:00"]
+    assert filter_since(rows, None) == rows
