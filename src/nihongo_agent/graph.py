@@ -8,6 +8,7 @@ from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel, ValidationError
 
 from nihongo_agent.agent import SYSTEM_PROMPT, _usage
+from nihongo_agent.guardrails import SAFETY_SETTINGS
 from nihongo_agent.retry import generate_with_retry
 from nihongo_agent.tools import execute_tool
 from nihongo_agent.tools_v1 import V1_DECLS, V1_REGISTRY
@@ -115,6 +116,7 @@ def build_graph(client, model: str, *, trace: TraceLog | None = None,
 
     def call_model(contents, config, node: str):
         started = time.perf_counter()
+        config = config.model_copy(update={"safety_settings": SAFETY_SETTINGS})  # mai i default
         response = generate_with_retry(client, model=model, contents=contents, config=config)
         trace.event("model", node=node, seconds=round(time.perf_counter() - started, 2),
                     **_usage(response))

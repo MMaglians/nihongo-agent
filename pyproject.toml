@@ -1,6 +1,6 @@
 [project]
 name = "nihongo-agent"
-version = "0.3.0"
+version = "0.4.0"
 description = "Japanese-learning tutor agent: LangGraph router, RAG over handwritten notes, progress memory (Gemini API), Docker and Azure services (local emulators)"
 readme = "README.md"
 authors = [
@@ -10,11 +10,13 @@ requires-python = ">=3.12"
 dependencies = [
     "azure-cosmos>=4.17.1",
     "azure-storage-blob>=12.31.1",
+    "fastapi>=0.165.0",
     "google-genai>=2.33.0",
     "langgraph>=1.2.19",
     "numpy>=2.5.4",
     "pypdf>=6.21.4",
     "python-dotenv>=1.2.4",
+    "uvicorn>=0.55.0",
 ]
 
 
@@ -24,5 +26,6 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "httpx>=0.28.1",
     "pytest>=9.1.1",
 ]

@@ -25,3 +25,21 @@ def test_extract_json_from_zip():
     with zipfile.ZipFile(buffer, "w") as z:
         z.writestr("jmdict-eng-common-3.6.2.json", '{"words": []}')
     assert fetch.extract_json(buffer.getvalue()) == b'{"words": []}'
+    
+
+
+
+def test_verify_sha256():
+    import hashlib
+    fetch.verify_sha256(b"abc", hashlib.sha256(b"abc").hexdigest())
+    with pytest.raises(RuntimeError, match="SHA-256"):
+        fetch.verify_sha256(b"abc", "0" * 64)
+
+
+def test_slim_keeps_lookup_and_quiz_identical():
+    from conftest import SAMPLE
+    from nihongo_agent.dictionary import Dictionary
+    full, small = Dictionary(SAMPLE, seed=7), Dictionary(fetch.slim(SAMPLE), seed=7)
+    assert all(full.lookup(form) == small.lookup(form) for form in full.index)
+    assert full.quiz(4) == small.quiz(4)
+    assert "id" not in fetch.slim(SAMPLE)["words"][0]               # i campi inutili spariscono

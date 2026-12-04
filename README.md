@@ -5,10 +5,10 @@ A Japanese-learning tutor agent on the Gemini API, built in two versions: v0 is 
 tool-calling loop (no agent framework) with a JMdict dictionary tool and a vocabulary quiz tool;
 v1 puts that loop inside a LangGraph graph with a router, RAG over my handwritten notes and persistent quiz progress.
 
-**Status:** v0.3.0. The v1 agent now runs in Docker next to local emulators of two Azure services
-(Blob Storage for the notes, Cosmos DB for the vector index), with configuration and secrets
-injected at runtime. No Azure subscription was used: the target cloud architecture is designed and
-costed, not deployed (see [Azure services, run locally](#azure-services-run-locally-v030)).
+**Status:** v0.4.0. The v1 agent is now an HTTP service (FastAPI) with an access token, light
+guardrails and structured JSON logs. The same image runs on Render (free tier) and, locally, next
+to emulators of two Azure services (Blob Storage and Cosmos DB). No Azure subscription was used:
+the target cloud architecture is designed and costed, not deployed (see [Deployed on Render](#deployed-on-render-v040) and [Azure services, run locally](#azure-services-run-locally-v030)).
 
 ## Problem
 When I study, I search the web for readings, meanings and explanations, but jumping between sites is tiring and, as a learner, I cannot easily tell which answer to trust, so it slows me down instead of helping. Dictionary tools such as Jisho already handle lookup well, so the goal is not a better dictionary: it is a study companion that I can talk to in plain language, that quizzes me in the same conversation and that, in later versions, will use my own notes and my own progress (what I got wrong, what I have not seen yet).
@@ -102,8 +102,9 @@ flowchart LR
     REG[("Container registry<br/>ACR or GHCR")] -.->|pull image| CA & JOB
     CA & JOB -.->|logs| LA[("Log Analytics")]
 ```
-Two pieces do not exist yet: an HTTP API in front of the agent (today it is a command-line chat)
-and progress stored in Cosmos DB instead of SQLite (a container's disk is not persistent).
+The HTTP API now exists (v0.4.0, see [Deployed on Render](#deployed-on-render-v040)). One piece is
+still missing: progress and conversation memory stored in Cosmos DB instead of SQLite and process
+memory (a container's disk is not persistent).
 
 **Estimated monthly cost** of the target architecture (prices of 2026-11-27, East US, USD;
 assumptions, sources and recommendations in [docs/COSTS.md](docs/COSTS.md)):
@@ -115,8 +116,50 @@ assumptions, sources and recommendations in [docs/COSTS.md](docs/COSTS.md)):
 | Largest item | container registry, 5.01 $ | Gemini API, 3.30 $ | Container Apps, 59.40 $ |
 | With an HTTP API (10 sessions per replica) | 5.13 $ | 8.35 $ | 41.68 $ |
 
+## Deployed on Render (v0.4.0)
+
+**Deployed on Render (free tier); architecture designed for Azure Container Apps, AI Search, Cosmos DB for NoSQL, Blob Storage and Key Vault, tested locally with emulators (not deployed on Azure).** Key Vault is covered by unit tests only.
+
+Demo video (about one minute, no voice: dictionary lookup, conversation memory, demo notes, a prompt injection rejected with 400, the request log line):
+
+TODO_VIDEO
+
+The service is TODO_LIVE.
+
+```mermaid
+flowchart LR
+    U["Client (Swagger or script)"] -->|HTTPS + access token| GU
+    subgraph R["Render Free web service (512 MB)"]
+        GU["Guards: token, rate limit, length, injection filter"] --> AG["LangGraph agent v1"]
+        AG --> DI[("JMdict slim")]
+        AG --> DN[("demo_notes")]
+        AG --> LG["JSON logs, one line per request"]
+    end
+    AG -->|model calls| GM["Gemini API"]
+```
+
+**Measured results** (2026-12-04, 25 requests sent by `scripts/run_demo_requests.py`, 8 s apart; figures from the service logs, summarized by `scripts/summarize_logs.py`):
+
+| Metric | Value |
+|---|---|
+| Requests (ok / errors) | 25 (25 / 0) |
+| Latency p50 / p95 | 6,772 / 12,337 ms |
+| Model time p50 | 6,760 ms |
+| Mean tokens per request (input / output) | 1,066 / 66 |
+| Estimated cost per request / per 1,000 requests | 0.000484 $ / 0.48 $ |
+| Tool calls (errors) | 13 (0) |
+| Cold start (`/health` after more than 15 min idle) | 27.8 s |
+| First chat request after wake-up | 5.1 s (4,841 ms inside the service) |
+| Image size / build / deploy | 180.2 MiB / 54.7 s / about 2 min |
+
+Notes:
+- Latency is almost all model time (p50 6,760 of 6,772 ms): the service adds milliseconds. Two requests on 2026-12-03 took 1.5 to 1.7 s, so the model's response time varies from day to day on the free tier.
+- With 25 requests the p95 depends on the few slowest ones: read it as indicative.
+- The cost is an estimate (token counts times the list price, 0.30 $ / 2.50 $ per million input / output tokens; query embeddings not counted). The real cost on the free tiers is 0 $.
+- Protections: access token (fail closed), 10 requests per minute, 1,000-character limit, heuristic prompt injection filter, minimized JSON logs. See [DECISIONS.md](DECISIONS.md), decisions 24 to 30.
+
 ## Quick start
-Requirements: Python 3.11+, [uv](https://docs.astral.sh/uv/), a Gemini API key (free tier).
+Requirements: Python 3.12+, [uv](https://docs.astral.sh/uv/), a Gemini API key (free tier).
 ```bash
 git clone https://github.com/MMaglians/nihongo-agent
 cd nihongo-agent
@@ -128,6 +171,21 @@ uv run python scripts/fetch_jmdict.py
 uv run python scripts/transcribe_notes.py raw_notes/notebook.pdf   # writes notes_draft/
 # review the files, move them to notes/, then:
 uv run python chat_v1.py
+```
+Run the HTTP service instead of the command-line chat (PowerShell):
+
+```powershell
+$env:NOTES_DIR = "demo_notes"
+$env:DEMO_ACCESS_TOKEN = "choose-a-long-random-token"
+uv run python -m nihongo_agent.api
+```
+
+Then open `http://localhost:8000/docs`, click **Authorize**, paste the token and try `POST /chat`.
+With Docker (put `NOTES_DIR` and `DEMO_ACCESS_TOKEN` in `.env`, without quotes):
+
+```bash
+docker build -t nihongo-agent .
+docker run --env-file .env -p 8000:8000 nihongo-agent
 ```
 
 ## Example session
@@ -328,12 +386,23 @@ emulator does not enforce authentication and implements a subset of the service,
 identity, Key Vault and cloud latency are designed, not tested.
 - With fewer than 1,000 vectors Cosmos DB answers DiskANN queries with an exact scan: the
 retrieval check validates the integration, not the quality of approximate search.
-- The agent is still a command-line chat: running it on Container Apps needs an HTTP API, and quiz
-progress (SQLite on a bind mount) would need to move to a managed database.
+- Quiz progress is stored in SQLite on the container's disk: on Render it is lost at every deploy
+or restart, and on Azure it would need to move to a managed database.
 - The secrets reach the container as environment variables from `.env`, visible with `docker inspect`.
 - The cost estimate uses East US prices, partly read from secondary sources (see docs/COSTS.md);
 an EU deployment needs re-pricing in an EU region.
 
+**Hosted service (v0.4.0)**
+- Render Free spins the service down after 15 minutes without traffic: the next request waits for a
+cold start (27.8 s measured on `/health`). The disk is reset on every deploy and restart; one
+instance with 512 MB of RAM.
+- Conversation memory lives in the process: it is lost when the service restarts or spins down.
+- Rate limit and lock are per process: one conversation turn at a time, no horizontal scaling.
+- The prompt injection filter is a heuristic (three regular-expression rules): it rejects obvious
+attempts, it is not a security boundary.
+- Latency depends mostly on the Gemini API free tier, which varied from 1.5 s to 12 s per request
+over two days; the p95 comes from only 25 requests.
+- Costs are estimates from token counts; the free tiers cost nothing.
 
 ## Cost
 Free tier: 0 $. Estimated pay-as-you-go equivalent, from the evaluations:
@@ -352,7 +421,9 @@ calls plus retries; token usage not logged, so its cost is not measured) and the
 note chunks, which is cached and recomputed only when the notes change.
 For the monthly cost of the target Azure architecture (hosting, database, storage, secrets,
 registry, logs and model), see [docs/COSTS.md](docs/COSTS.md).
-
+Hosted service (v0.4.0, measured on 2026-12-04 over 25 requests): about 0.000484 $ per request,
+0.48 $ per 1,000 requests at list prices; 0 $ on the free tiers
+(see [Deployed on Render](#deployed-on-render-v040)).
 
 ## Project structure
 ```text
@@ -378,6 +449,11 @@ nihongo-agent/
 │   ├── secret_store.py         # get_secret(): environment variables or Azure Key Vault
 │   ├── azure_config.py         # Azure settings, Cosmos client, wait for the emulator
 │   ├── azure_notes.py          # notes in Blob Storage, vectors in Cosmos DB
+│   ├── api.py                  # HTTP service: /health, /chat with access token
+│   ├── guardrails.py           # rate limit, input length, prompt injection filter
+│   ├── observe.py              # request id, model time, tokens and cost per request
+│   ├── app_logging.py          # JSON logs, one line per request, secrets redacted
+│   ├── log_stats.py            # p50/p95 latency, tokens and cost from the logs
 │   ├── notes_backend.py        # NOTES_BACKEND: local index or Cosmos DB
 │   ├── backend_eval.py         # interleaved, blind comparison of the two backends
 │   ├── costs.py                # monthly cost model (prices from docs/cost_inputs.json)
@@ -389,7 +465,10 @@ nihongo-agent/
 │   ├── upload_notes_blob.py    # notes/ -> Blob Storage
 │   ├── index_notes_cosmos.py   # Blob -> Gemini embeddings -> Cosmos DB
 │   ├── compare_retrieval.py    # local vs Cosmos retrieval on the notes questions
-│   └── estimate_costs.py       # monthly cost table per scenario
+│   ├── estimate_costs.py       # monthly cost table per scenario
+│   ├── summarize_logs.py       # latency and cost summary from the JSON logs
+│   └── run_demo_requests.py    # 25 test requests to the deployed service
+├── demo_notes/                 # public demo notes used by the hosted service
 ├── tests/                      # pytest suite (no network)
 ├── docs/SCOPE.md               # scope and success criteria
 ├── docs/context_and_memory.md  # consulting memo: what goes in the context vs in memory
@@ -411,8 +490,10 @@ with the Group's [licence](https://www.edrdg.org/edrdg/licence.html)
 (Creative Commons Attribution-ShareAlike 4.0). See the
 [JMdict project](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project).
 The JSON conversion comes from [jmdict-simplified](https://github.com/scriptin/jmdict-simplified).
-The dictionary file is not included in this repository: `scripts/fetch_jmdict.py` downloads it
-(re-run it to update the data).
+The dictionary file is not included in this repository: `scripts/fetch_jmdict.py` downloads a
+pinned release (3.6.2+20261026175559), checks its SHA-256 checksum and writes a slim copy without
+the fields the agent does not use (384 MB to 238 MB), so that it fits in the 512 MB of the hosted
+service.
 
 **My notes are private.** The handwritten notebook, its PDF export, the transcripts, the notes index, the progress database and the full evaluation results are not in this repository and are excluded by `.gitignore` (`raw_notes/`, `notes_draft/`, `notes/`, `data/`, `logs/`). `eval/results_v1.json` replaces the answers that quote my notes with a placeholder. The notes are sent to the Gemini API for transcription and embeddings; under the Gemini API Additional Terms (read on 2026-10-30), for users in the EEA prompts and responses are not used to improve Google's products.
 Course materials I studied from (Marugoto, The Japan Foundation) are not included or indexed: their terms allow personal use only.
