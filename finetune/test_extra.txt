@@ -1,0 +1,38 @@
+# categoria | messaggio | previous (facoltativo: quiz)
+# Bozza scritta da Claude il 7/12, rivista PRIMA di generare il train. Congelate: non modificarle dopo aver visto i risultati.
+
+# --- usa_tool (8) ---
+parola | Che significa 引き出し?
+parola | てがみ vuol dire cosa?
+lettura | 地下鉄 come si pronuncia?
+quiz | Ho dieci minuti liberi, interrogami un po' sul vocabolario
+risposta_quiz | D | quiz
+risposta_quiz | mmh forse la seconda opzione, B | quiz
+progressi | Quali parole sbaglio più spesso?
+progressi | Rifacciamo le domande che ho sbagliato ieri
+
+# --- recupera (12) ---
+forma_coniugata | Che vuol dire 待っています?
+forma_coniugata | tabemashita cosa vuol dire?
+forma_coniugata | Traduzione di のみません?
+forma_coniugata | 行きました è il passato di quale verbo?
+grammatica_espressioni | Come si chiede il prezzo in un negozio?
+grammatica_espressioni | Che differenza c'è tra kore, sore e are?
+grammatica_espressioni | Come si contano gli oggetti lunghi, tipo le penne?
+grammatica_espressioni | Come si dice "mi piace il sushi"?
+grammatica_espressioni | Come si mettono gli aggettivi al passato?
+appunti_espliciti | Cosa c'era nella lezione sulle ore?
+appunti_espliciti | Nei miei appunti ho qualcosa sui verbi di movimento?
+appunti_espliciti | Rileggimi cosa ho annotato sulla forma te
+
+# --- rispondi (10) ---
+saluti_chiacchiera | Buongiorno! Oggi sono carico
+saluti_chiacchiera | ok grazie, ci sentiamo domani
+saluti_chiacchiera | questa non la sapevo
+meta | Puoi anche leggere i miei appunti?
+meta | Chi ti ha programmato?
+cultura_generale | Qual è la montagna più alta del Giappone?
+cultura_generale | Qual è il periodo migliore per vedere i ciliegi in fiore in Giappone?
+cultura_generale | Quanti giorni ha un anno bisestile?
+metodo_di_studio | Meglio studiare la mattina o la sera?
+metodo_di_studio | Ho saltato tre giorni di studio, come recupero?

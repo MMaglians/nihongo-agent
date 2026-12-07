@@ -1,0 +1,58 @@
+{"message": "Che cosa significa 買い物?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Mi spieghi la parola 船?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "しんぶん, che vuol dire?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Cosa vuol dire パソコン?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Mi spieghi la parola ねんがじょう?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Cosa significa la parola 如何?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Come si legge 図書館?", "previous": "(nessuno)", "category": "lettura", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Qual è la lettura di 昨日?", "previous": "(nessuno)", "category": "lettura", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Mi dici come si pronuncia 友達?", "previous": "(nessuno)", "category": "lettura", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Che cosa significa 山田太郎?", "previous": "(nessuno)", "category": "assente", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Mi spieghi la parola ほげふが?", "previous": "(nessuno)", "category": "assente", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Come si legge 蟷螂?", "previous": "(nessuno)", "category": "assente", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Fammi un quiz di 2 domande.", "previous": "(nessuno)", "category": "quiz", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Vorrei ripassare: mettimi alla prova con 3 domande a scelta multipla.", "previous": "(nessuno)", "category": "quiz", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Interrogami sul vocabolario, ma solo 4 parole.", "previous": "(nessuno)", "category": "quiz", "route": "usa_tool", "source": "v1_eval"}
+{"message": "Ciao, come stai?", "previous": "(nessuno)", "category": "senza_tool", "route": "rispondi", "source": "v1_eval"}
+{"message": "Che tempo fa oggi a Tokyo?", "previous": "(nessuno)", "category": "senza_tool", "route": "rispondi", "source": "v1_eval"}
+{"message": "Cosa sai fare?", "previous": "(nessuno)", "category": "senza_tool", "route": "rispondi", "source": "v1_eval"}
+{"message": "Cosa è un buco nero?", "previous": "(nessuno)", "category": "senza_tool", "route": "rispondi", "source": "v1_eval"}
+{"message": "Quanto fa 2 + 2?", "previous": "(nessuno)", "category": "senza_tool", "route": "rispondi", "source": "v1_eval"}
+{"message": "Come si dicono i giorni della settimana in giapponese?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Quale è la struttura grammaticale per chiedere un permesso?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Cosa ho scritto su Imasu e Arimasu?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Cosa ho scritto su yomimasu?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Cpsa vuol dire 読みます?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Quale è la traduzione di 覚えます?", "previous": "(nessuno)", "category": "appunti", "route": "recupera", "source": "v1_eval"}
+{"message": "Cosa ho scritto su tokoro?", "previous": "(nessuno)", "category": "appunti_assente", "route": "recupera", "source": "v1_eval"}
+{"message": "Cosa ho scritto su agemasu e moraimasu?", "previous": "(nessuno)", "category": "appunti_assente", "route": "recupera", "source": "v1_eval"}
+{"message": "Che significa 引き出し?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "extra"}
+{"message": "てがみ vuol dire cosa?", "previous": "(nessuno)", "category": "parola", "route": "usa_tool", "source": "extra"}
+{"message": "地下鉄 come si pronuncia?", "previous": "(nessuno)", "category": "lettura", "route": "usa_tool", "source": "extra"}
+{"message": "Ho dieci minuti liberi, interrogami un po' sul vocabolario", "previous": "(nessuno)", "category": "quiz", "route": "usa_tool", "source": "extra"}
+{"message": "D", "previous": "Domanda: che cosa significa 擦り傷 (すりきず)?\nA) pulverization\nB) letter (e.g. of complaint)\nC) scratch\nD) kinesiology", "category": "risposta_quiz", "route": "usa_tool", "source": "extra"}
+{"message": "mmh forse la seconda opzione, B", "previous": "Domanda: che cosa significa 母 (はは)?\nA) mother\nB) Japanese company (business, firm)\nC) Imperial gift\nD) three wheels", "category": "risposta_quiz", "route": "usa_tool", "source": "extra"}
+{"message": "Quali parole sbaglio più spesso?", "previous": "(nessuno)", "category": "progressi", "route": "usa_tool", "source": "extra"}
+{"message": "Rifacciamo le domande che ho sbagliato ieri", "previous": "(nessuno)", "category": "progressi", "route": "usa_tool", "source": "extra"}
+{"message": "Che vuol dire 待っています?", "previous": "(nessuno)", "category": "forma_coniugata", "route": "recupera", "source": "extra"}
+{"message": "tabemashita cosa vuol dire?", "previous": "(nessuno)", "category": "forma_coniugata", "route": "recupera", "source": "extra"}
+{"message": "Traduzione di のみません?", "previous": "(nessuno)", "category": "forma_coniugata", "route": "recupera", "source": "extra"}
+{"message": "行きました è il passato di quale verbo?", "previous": "(nessuno)", "category": "forma_coniugata", "route": "recupera", "source": "extra"}
+{"message": "Come si chiede il prezzo in un negozio?", "previous": "(nessuno)", "category": "grammatica_espressioni", "route": "recupera", "source": "extra"}
+{"message": "Che differenza c'è tra kore, sore e are?", "previous": "(nessuno)", "category": "grammatica_espressioni", "route": "recupera", "source": "extra"}
+{"message": "Come si contano gli oggetti lunghi, tipo le penne?", "previous": "(nessuno)", "category": "grammatica_espressioni", "route": "recupera", "source": "extra"}
+{"message": "Come si dice \"mi piace il sushi\"?", "previous": "(nessuno)", "category": "grammatica_espressioni", "route": "recupera", "source": "extra"}
+{"message": "Come si mettono gli aggettivi al passato?", "previous": "(nessuno)", "category": "grammatica_espressioni", "route": "recupera", "source": "extra"}
+{"message": "Cosa c'era nella lezione sulle ore?", "previous": "(nessuno)", "category": "appunti_espliciti", "route": "recupera", "source": "extra"}
+{"message": "Nei miei appunti ho qualcosa sui verbi di movimento?", "previous": "(nessuno)", "category": "appunti_espliciti", "route": "recupera", "source": "extra"}
+{"message": "Rileggimi cosa ho annotato sulla forma te", "previous": "(nessuno)", "category": "appunti_espliciti", "route": "recupera", "source": "extra"}
+{"message": "Buongiorno! Oggi sono carico", "previous": "(nessuno)", "category": "saluti_chiacchiera", "route": "rispondi", "source": "extra"}
+{"message": "ok grazie, ci sentiamo domani", "previous": "(nessuno)", "category": "saluti_chiacchiera", "route": "rispondi", "source": "extra"}
+{"message": "questa non la sapevo", "previous": "(nessuno)", "category": "saluti_chiacchiera", "route": "rispondi", "source": "extra"}
+{"message": "Puoi anche leggere i miei appunti?", "previous": "(nessuno)", "category": "meta", "route": "rispondi", "source": "extra"}
+{"message": "Chi ti ha programmato?", "previous": "(nessuno)", "category": "meta", "route": "rispondi", "source": "extra"}
+{"message": "Qual è la montagna più alta del Giappone?", "previous": "(nessuno)", "category": "cultura_generale", "route": "rispondi", "source": "extra"}
+{"message": "Qual è il periodo migliore per vedere i ciliegi in fiore in Giappone?", "previous": "(nessuno)", "category": "cultura_generale", "route": "rispondi", "source": "extra"}
+{"message": "Quanti giorni ha un anno bisestile?", "previous": "(nessuno)", "category": "cultura_generale", "route": "rispondi", "source": "extra"}
+{"message": "Meglio studiare la mattina o la sera?", "previous": "(nessuno)", "category": "metodo_di_studio", "route": "rispondi", "source": "extra"}
+{"message": "Ho saltato tre giorni di studio, come recupero?", "previous": "(nessuno)", "category": "metodo_di_studio", "route": "rispondi", "source": "extra"}

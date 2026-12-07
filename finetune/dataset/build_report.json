@@ -1,0 +1,36 @@
+{
+  "raw": 600,
+  "too_long_or_short": 4,
+  "duplicates": 15,
+  "contaminated": {
+    "quasi uguale a": 13,
+    "argomento del test": 6
+  },
+  "train": 504,
+  "val": 58,
+  "test": 58,
+  "train_routes": {
+    "recupera": 172,
+    "rispondi": 170,
+    "usa_tool": 162
+  },
+  "test_routes": {
+    "usa_tool": 23,
+    "rispondi": 15,
+    "recupera": 20
+  },
+  "train_categories": {
+    "appunti_espliciti": 50,
+    "cultura_generale": 54,
+    "forma_coniugata": 54,
+    "grammatica_espressioni": 68,
+    "lettura": 32,
+    "meta": 23,
+    "metodo_di_studio": 52,
+    "parola": 44,
+    "progressi": 27,
+    "quiz": 34,
+    "risposta_quiz": 25,
+    "saluti_chiacchiera": 41
+  }
+}
