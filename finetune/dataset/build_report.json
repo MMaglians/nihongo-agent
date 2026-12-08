@@ -1,16 +1,16 @@
 {
-  "raw": 600,
+  "raw": 599,
   "too_long_or_short": 4,
   "duplicates": 15,
   "contaminated": {
     "quasi uguale a": 13,
     "argomento del test": 6
   },
-  "train": 504,
+  "train": 503,
   "val": 58,
   "test": 58,
   "train_routes": {
-    "recupera": 172,
+    "recupera": 171,
     "rispondi": 170,
     "usa_tool": 162
   },
@@ -20,7 +20,7 @@
     "recupera": 20
   },
   "train_categories": {
-    "appunti_espliciti": 50,
+    "appunti_espliciti": 49,
     "cultura_generale": 54,
     "forma_coniugata": 54,
     "grammatica_espressioni": 68,

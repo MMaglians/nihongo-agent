@@ -23,4 +23,8 @@ router failures, so they must measure generalisation). For the extra test set on
 are excluded (Jaccard >= 0.7 or containment >= 0.85 on character trigrams, plus every spelling
 and reading of its Japanese words): same topic with different wording is allowed, so on day 3
 accuracy is also reported separately for the 28 v1 questions and the 30 extra ones.
-Label noise: 0/60 route errors in a hand-checked sample (Wilson 95% CI 0-0.06).
+Label noise: 0 clear route errors and 1 ambiguous label in two hand-checked samples (~110 distinct
+training examples; Wilson 95% CI about 0-0.03). Ambiguous by design: Italian-to-Japanese lookups
+("come si dice gatto") go to `recupera`, since the dictionary tool only covers Japanese-to-English.
+One synthetic message removed by hand from the raw file before training ("appunti sui giorni":
+same topic as a v1 router failure, not caught by the phrase list).
