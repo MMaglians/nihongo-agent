@@ -171,3 +171,72 @@ Decision: the hosted service reads `demo_notes/` (short notes written for the de
 my handwritten notes stay in `notes/`, ignored by Git. Why: a public service must not expose
 personal material. Consequence: answers about notes on the hosted service show the mechanism, not my
 real notebook.
+
+## 31. The router as the fine-tuning target
+The v1 eval had 3 router errors, all from an unwritten rule: conjugated verbs and lesson topics go
+to the notes, because the dictionary only has dictionary forms. A narrow task with a fixed JSON
+output and an automatic metric, where examples can teach a behaviour (not knowledge). Rejected:
+fine-tuning the quiz generator, which code already makes correct by construction.
+
+## 32. Synthetic training data, labels by construction, frozen hand-written test
+503 training and 58 validation messages generated with Gemini category by category; the label is
+the category requested, not the production router's output (otherwise the student would copy the
+teacher's errors). Test: the 28 v1 questions plus 30 written before any generation and frozen.
+Contamination checks: every spelling and reading of the test's Japanese words, the v1 failure
+topics, near copies (trigram Jaccard >= 0.7 or containment >= 0.85). Dropped: 15 duplicates and
+19 contaminated messages, plus one removed by hand. Policy and label noise in finetune/LABELING.md.
+
+## 33. TRL + PEFT, 16-bit LoRA on Qwen3-0.6B
+Qwen3-0.6B (Apache-2.0) fits a free Colab T4 in fp16 (peak 2.2 GB), so QLoRA's 4-bit base was not
+needed and would cost quality on a small model. TRL was tested end to end on CPU before using the
+GPU. Standard hyperparameters, no search: r=16, alpha=32, all linear layers (10,092,544 trainable
+parameters, 1.7%), lr 2e-4, 3 epochs, batch 16. Loss only on the JSON and the end-of-turn token;
+the training prompt is the same string used at inference. fp16 mixed precision with bf16 turned
+off by hand (TRL turns it on by default and the T4, compute capability 7.5, has no native bf16).
+
+## 34. Same prompt for the three models, evaluation plan fixed before the predictions
+The labelling policy is written in the prompt ("politica"), so the comparison measures the model,
+not the prompt: the prompt step comes before fine-tuning. Criteria in finetune/EVAL_PLAN.md,
+committed before any prediction.
+
+## 35. When fine-tuning is worth it (week 10 results)
+Test set of 58 messages, greedy decoding, Wilson 95% CI, exact McNemar on the same messages.
+
+| | Qwen3-0.6B base | + LoRA | Gemini 3.5 Flash-Lite |
+|---|---|---|---|
+| Route accuracy | 16/58, 0.28 [0.18, 0.40] | 53/58, 0.91 [0.81, 0.96] | 55/58, 0.95 [0.86, 0.98] |
+| Valid JSON | 45/58 | 58/58 | 58/58 (schema-constrained) |
+| Median latency | 547 ms (T4) | 1,674 ms right after training; 851 ms reloaded; 776 ms merged (T4, later session) | 1,034 ms (from my PC) |
+| Cost per 1,000 requests | $0.071 | $0.093 merged ($0.184 with the 1,674 ms run) | $0.098 |
+
+- Fine-tuning taught the format and the policy: 39 messages right only with LoRA, 2 only with the
+  base (p < 0.0001), +0.64 [+0.48, +0.78]. Training took 208 s ($0.02 at list price, $0 on Colab).
+- LoRA vs Gemini with the same prompt: 1 vs 3 discordant messages, p = 0.63, difference -0.03
+  [-0.10, +0.03]. No evidence of a difference, and n = 58 cannot rule out LoRA being up to 10
+  points worse. The pre-registered quality gate is passed (58/58 valid JSON, 2 messages behind).
+- Writing the policy in the prompt did most of the work for Gemini: the cheap step comes first.
+- Latency is not comparable across Colab sessions. The 3x gap in the first session (547 vs 1,674 ms)
+  is not explained by the adapter: reloaded in a later session, the same adapter took 851 ms
+  unmerged and 776 ms merged (same 58 routes), a saving of about 9%. My hypothesis (the unmerged
+  adapter) was wrong as the main cause; I did not isolate the real one (model state right after
+  training, or a shared T4). Not measured: the base model in the same session as the merged run.
+- Cost: at full utilisation a merged adapter on one T4 costs about as much as Gemini ($0.093 vs $0.098
+  per 1,000 requests). The difference is idle time: a dedicated T4 is about $255/month (GPU only,
+  VM excluded) and breaks even with Gemini at about 2.6 million requests/month, close to the
+  roughly 3.4 million one T4 could serve one request at a time.
+
+Decision: Gemini stays as the router. LoRA passes the quality gate, but there is no free always-on
+GPU, and at demo volume the API costs about $0.10 per 1,000 requests.
+
+Fine-tuning is worth it when: the task is narrow, labels are stable and an eval set exists; a
+written policy cannot be carried by the prompt or makes it too long; volume is high (millions of
+requests per month) or traffic can be batched; data cannot leave the company or the device; or a
+latency budget rules out a network call. It is not worth it at low volume, while the policy is
+still changing, for knowledge (that is RAG's job), or without an eval.
+Lesson: the decision rule in EVAL_PLAN.md covered quality only; next time cost and latency
+thresholds go into the plan before the run, and latency is measured in one session.
+
+Forgetting probe (3 prompts, greedy, qualitative): both models answer in free text, not JSON, so
+the adapter did not take over the format. The 0.6B base is already poor in Italian (both wrong on
+photosynthesis and on 17 x 3). LoRA wrote one Spanish word and repeated itself once. Three prompts
+cannot measure forgetting: no evidence of catastrophic forgetting, and no evidence of its absence.
