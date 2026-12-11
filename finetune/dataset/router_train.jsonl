@@ -1,0 +1,503 @@
+{"message": "Nel mio quaderno ho un buco sugli aggettivi na mi dici che avevamo detto", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Avrei bisogno di un piccolo aiuto: cosa avevamo annotato riguardo alla forma negativa?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Negli appunti dei kanji cosa c'è?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Professore, controllando i miei appunti ho notato un buco sulla regola delle particelle.", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa dicevano gli appunti sul tempo?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Prof mi dice cosa abbiamo scritto degli aggettivi", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non ricordo la lezione sui verbi suru mi dice cosa avevamo appuntato", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Hai i miei appunti sulla scuola?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ho perso un pezzo per strada: cosa avevamo annotato nel quaderno per fare le domande?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Negli appunti ho scritto male i verbi intransitivi mi dice cosa avevamo visto", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Cosa ho scritto sui verbi nel quaderno?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Prof mi ricorda cosa c era scritto sugli appunti dei saluti", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Cosa abbiamo scritto nella lezione passata?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile tutor, mi potrebbe rinfrescare la memoria sugli aggettivi che abbiamo scritto a lezione?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sul quaderno ho un dubbio sui verbi ichidan mi dice cosa avevamo scritto", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Scusi la domanda, ma sul mio quaderno c'è una frase incomprensibile sulla forma in te.", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile insegnante, mi sfugge una cosa: negli appunti cosa c'era sulla forma cortese?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile tutor, mi aiuti a ricordare cosa abbiamo scritto a lezione sui verbi transitivi?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa avevo scritto sulla lezione dei contatori", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi aiuti con gli appunti della lezione sui dimostrativi", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Scusi, le dispiace dirmi cosa abbiamo appuntato sul verbo desu?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa c'scritto nel quaderno per i contatori?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nella lezione sui trasporti cosa ho scritto?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ho perso gli appunti sulla forma te mi dici cosa avevamo scritto", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Potrebbe ripetermi cosa abbiamo spiegato a lezione sui kanji di base?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Cosa diceva il mio quaderno sulla data?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Riguardo agli aggettivi che appunti ho?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ma la regola dei verbi presa a lezione qual era", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nel mio quaderno c'è la formate?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potrebbe gentilmente ricordarmi cosa ci siamo detti a lezione sui verbi di movimento?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nella lezione di ieri cosa ho segnato?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa avevo scritto sul quaderno riguardo ai verbi di movimento", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Hai presente i kanji di base cosa c era sul quaderno", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Hai detto qualcosa sui saluti a lezione?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi scuso per il disturbo, ma cosa avevamo scritto nel quaderno sulla famiglia?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa ho segnato nel quaderno per i negozi?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non ricordo più cosa avevo annotato nel quaderno riguardo all'ora e ai minuti.", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Mi mandi cosa avevamo appuntato sui numeri grandi", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi l'orario, mi sa dire cosa c'era scritto nel quaderno a proposito dei contatori?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi ridice cosa c era negli appunti della lezione sui vocaboli della cucina", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa abbiamo spiegato nella lezione di ieri?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa c'è sul cibo nei miei appunti?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Prof nella lezione suiniji che cosa abbiamo segnato", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Ma per la particella wa cosa avevamo scritto sul quaderno", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Le dispiace dirmi cosa c'era scritto negli appunti a proposito della particella wa?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nel quaderno cosa ho messo per la famiglia?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa avevo appuntato sui pronomi?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nella lezione di ieri sui verbi al passato cosa ho segnato", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nel quaderno c'è la regola dei verbi?", "category": "appunti_espliciti", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "quanto dista osaka da tokyo più o meno", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "ma il tè matcha fa davvero così bene alla salute", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è il paese più grande?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è il monte più alto?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è l'animale più veloce?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quali sono le principali festività nazionali che si celebrano durante la stagione estiva?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Chi ha inventato la lampadina?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sapresti consigliarmi un buon libro per approfondire la storia antica del Giappone?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Mi spiegheresti come si festeggia il Capodanno nella tradizione giapponese?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi piacerebbe capire quanti abitanti ci sono attualmente nella città di Tokyo.", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Ho letto che in Giappone ci sono terme naturali chiamate onsen, come funzionano?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Mi piacerebbe sapere qual è il vulcano attivo più pericoloso situato in territorio giapponese.", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spiega come funziona lo shinkansen", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potresti spiegarmi qual è l'importanza economica e culturale della coltivazione del riso in Giappone?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "perché in giappone si inchinano invece di darsi la mano", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potresti indicarmi le differenze principali tra un tempio shintoista e un tempio buddhista?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ho sentito parlare della fioritura dei ciliegi, ma in quale periodo dell'anno avviene solitamente?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "perché i ciliegi in fiore durano così poco", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è la capitale dell'Australia?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quante ossa ha il corpo umano?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potresti dirmi quanti chilometri quadrati misura l'estensione totale del territorio giapponese?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è il fiume più lungo?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma i gatti nei bar giapponesi sono liberi di girare", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma a Tokyo fa molto freddo d inverno", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che lingua si parla in Brasile?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "qual è il piatto tipico più famoso della regione del kansai", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi incuriosisce molto la cultura dei samurai, in quale secolo hanno avuto il loro massimo splendore?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanti continenti esistono?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "che differenza c'è tra shintoismo e buddismo", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma è vero che in giappone non usano i contanti", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Vorrei sapere quali sono le principali mete turistiche consigliate per chi visita Kyoto per la prima volta.", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanti pianeti ci sono?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è il pianeta rosso?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanto dista la Luna?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "ma quanti anni ha l imperatore attuale", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "quanto costa un biglietto aereo per andare a kyoto", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Dove si trova il monte Fuji?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sapresti dirmi quali sono i tre ingredienti fondamentali che non possono mai mancare nella cucina tradizionale giapponese?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sapresti dirmi qual è il piatto tipico della cucina di Osaka che non dovrei assolutamente perdere?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Chi ha scoperto l'America?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "ma la yakuza esiste ancora oggi", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanto fa sette per otto?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Sapresti dirmi quale imperatore ha unificato il Giappone nel periodo Sengoku?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "secondo lei qual è la capitale economica del paese", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "che anno era quando hanno fatto le olimpiadi a tokyo", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "In che anno è iniziata la guerra?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma è vero che le case giapponesi non hanno il riscaldamento centrale", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi racconta la storia dei samurai", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Chi ha scritto la Divina Commedia?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è la moneta ufficiale del Giappone e qual è il tasso di cambio indicativo con l'euro?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanti abitanti ha Tokyo?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "In quale anno è nato Dante?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Potresti spiegarmi brevemente come funziona il sistema di trasporto dei treni proiettile Shinkansen?", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "ma il monte fuji è un vulcano attivo", "category": "cultura_generale", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi sensei, saprebbe dirmi cosa significa il verbo肥えました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potrebbe dirmi cosa vuol dire 配ります?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "hanemashita che verbo è", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "utta che significa", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Traduzione di mochinaoshimashita?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi il disturbo, mi spiega 跳ね上がりました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "kasegu no imiga", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "dekaketeiru cosa vuol dire", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "odorokimashita traduzione?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Megumareru, che significa?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno, mi potrebbe tradurre per favore la forma 注ぎました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa significa mienai?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "hippatteimasu traduzione", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Osoreru, che significa?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "cosa vuol dire fuku no", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Scusi, mi sa dire la traduzione di 震えない?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Prof, che significa torimashita?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma naetemasu che significa", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "puoi tradurmi yabureta", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "osewaninarimashita che vuol dire", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "sensei yadoru significato?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "narabeta cosa significa", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile tutor, qual è la traduzione esatta di 伝って?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Scusi sensei, come posso tradurre 読み上げる?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi, ho trovato questo verbo 唸りました, me lo traduce per favore?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Majwarimasu, mi traduci?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi scusi, potrei sapere cosa significa 着せない?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi spieghi uketoru?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Umatte, cosa vuol dire?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Cosa vuol dire torikaete?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "habanda tte imiga wakaranai", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Buongiorno, mi saprebbe dire cosa vuol dire ことが出来て?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Okikaete, che vuol dire?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi il disturbo, come posso tradurre 綴って?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile insegnante, come si traduce 沿います?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "kikitotta cosa vuol dire", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ciao sensei, mi tradurresti per favore 占めました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Tayashimasu, che significa?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Cosa significa muragatte?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno, mi aiuterebbe a capire 逃げ切りました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "tsumekomimashita traduzione?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi aiuti con taoremasu?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi sensei, mi sa dire cosa significa 駆けない?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile tutor, mi spiegherebbe cosa vuol dire 痛みました?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ciao, mi spieghi per favore il significato di 立て替えない?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Traduzione per kubarimasu?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "To garimasu, che significa?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "tooshita cosa significa", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Hareru, traduzione?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Traducimi mikomimasu?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi traduci nekashimasu?", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "nareteimasu cosa vuol dire", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "arasottemasu traduzione please", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "kurihirogeteiru traduzione", "category": "forma_coniugata", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Perche si dice arigatou gozaimasu e non solo arigatou", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "mi spieghi dove va messa la particella mo", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "non ho capito bene come funzionano gli aggettivi in i", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quando si usa desuta in giapponese", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi insegni i vocaboli del cibo", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "come faccio a fare le frasi negative", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si dice gatto in giapponese", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "C e una regola per i verbi al passato?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi il disturbo, saprebbe dirmi qual è la differenza tra desu e masu?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Vorrei capire quando bisogna usare la particella o.", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno sensei, potrei sapere come si traduce la parola gatto in giapponese?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Regola dei verbi?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma qual e la differenza tra wa e ga", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Scusi la domanda, come si chiamano i membri della famiglia in giapponese?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Spieghi wa e ga?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "quando devo usare o invece di wa", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno, come si traduce l'espressione piacere di conoscerti?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "mi spieghi quando usare ni o de", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi dici i termini per i membri della famiglia", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Come si conta fino a dieci?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "mi dai i nomi delle stagioni", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Vorrei sapere qual è la regola per contare gli oggetti tondi.", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quali sono i mesi?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come chiedere l'ora?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buonasera, potrei sapere come si dice non lo so?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come si dice grazie?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quando uso no?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi dici i nomi degli animali", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Salve, mi direbbe come si forma il tempo presente e futuro?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si dice ti voglio bene", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Nomi dei colori?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Sensei, potrebbe spiegarmi l'uso degli aggettivi in na?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Come si chiede l ora per favore", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Come si traduce in giaponese io vado a casa", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "perche a volte non si pronuncia la u", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Significato di arigatou", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spieghi come funzionano i contatori", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "qual e la forma negativa dei verbi", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Potrebbe spiegarmi la regola per fare le domande?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Come si forma il plurale?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "qual e la regola per il passato dei verbi", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "come si traduce ho fame", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Salve, mi spiega per favore come si formano i verbi al passato?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si chiede il prezzo di una cosa", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Mi scrivi come si dicono i colori", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sensei, potrei sapere come si dicono i vari cibi in giapponese?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi aiuti a capire i kanji dei numeri", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi, mi spiega come si usa la forma negativa dei verbi?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Vocaboli della cucina?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come si usa mo?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spieghi quando si usa desu", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "quando devo mettere ni invece di de", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buonasera sensei, come si dice mi dispiace in giapponese?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si usa l aggettivo na", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi scusi, mi direbbe i nomi dei mesi dell'anno?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Termini per la famiglia?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi, mi spiega come si usa l'aggettivo i?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Significato di sumimasen", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "quando si usao to oppure ya per dire e", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "vorrei sapere i nomi dei mesi", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "potrei sapere come si dicono i mesi dell anno", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Qual è il verbo mangiare?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "prof come si traducono i colori", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Vorrei capire quando è corretto usare la particella ni invece di de.", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come si saluta?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Come si dice gatto?", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "potresti spiegarmi come funzionano i contatori", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "mi insegni a contare le cose piatte", "category": "grammatica_espressioni", "route": "recupera", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "漂白 come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come si legge 対戦?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "首飾り come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma 何日 come si legge", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "non so come leggere社会的", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "連発 la lettura?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "lettura di 事 per favore", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Leggere 満期", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Mi dici la lettura di 議院?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si legge 控え", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi aiuti a leggere 藻", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "pronuncia di 神業?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "potresti dirmi come si legge 減点", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi aiuti con 差し伸べる?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "mi spieghi come si legge 互選", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "come si pronuncia城下町", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "逃亡 come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "lettura di 略語", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non so leggere 空手", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "奢る come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "qual è la pronuncia di 金額", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "特定 come si pronuncia", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Pronuncia per 伝票?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si legge la parola 議員", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "lettura per 詰む", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Lettura di 個性?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come si legge 阪神", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "航空自衛隊 come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "種目 come si legge", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi dici 決め球?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Lettura per 気心?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "浮上 come si legge?", "category": "lettura", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Quali cose fai?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "chi è che ti ha creato", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "cosa sei capace di fare", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "spiegami un po come funzioni", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ciao chi ti ha fatto", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "qual è il tuo scopo principale", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come posso usare il tuo aiuto", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "funzioni con l intelligenza artificiale", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "puoi aiutarmi col giapponese e dimmi come", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "chi ti ha progettato", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Chi ti ha creato?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come funzioni?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa puoi insegnarmi?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "vorrei capire come funzioni", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "mi spieghi cosa puoi fare per me", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Come mi aiuti?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Chi ti ha fatto?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "chi ti ha inventato", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "come ti hanno programmato", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che poteri hai?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma tu chi sei esattamente", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "chi c'è dietro a questo programma", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Chi sei esattamente?", "category": "meta", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Dedico circa un'ora al giorno allo studio, secondo lei è sufficiente per vedere dei miglioramenti costanti?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non so se concentrarmi prima sulla lettura o sull ascolto", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quante ore al giorno dovrei studiare per vedere miglioramenti rapidi", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "A volte mi sento sopraffatto dalla quantità di cose da imparare, come posso suddividere gli obiettivi?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Mi sento un po in svantaggio rispetto agli altri studenti del corso", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ho paura di non farcela mai", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quale app consigli per iniziare?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi piacerebbe sapere come gestiva il suo studio quando ha iniziato a imparare una lingua così diversa.", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sto perdendo la voglia di studiare perché mi sembra tutto troppo difficile", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Voglio migliorare la mia memoria", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Secondo te ha senso usare le flashcard tutti i giorni", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "A volte faccio davvero fatica a mantenere la costanza, cosa mi suggerisce per ritrovare la motivazione?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ho troppa ansia per il prossimo test non credo di farcela", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ogni volta che studio mi viene sonno come posso fare per restare concentrato", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ci sono dei giorni in cui proprio non riesco a concentrarmi, come gestisce questi momenti di blocco?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Come posso organizzare il ripasso?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "C'è un modo particolare per strutturare le pause durante lo studio per non perdere la concentrazione?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sto cercando di capire quale sia il momento della giornata migliore per studiare, lei cosa consiglia?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Quante parole imparare ogni giorno?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Sono bloccato non riesco a trovare un ritmo costante nello studio", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sono stanco di studiare la grammatica", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi dai un consiglio su come suddividere i compiti durante i giorni feriali", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Dimentico sempre i vecchi kanji", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sono troppo frustrato con la grammatica non capisco come usare le particelle", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Ho l'impressione di dimenticare subito quello che studio la mattina, è normale all'inizio?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Studio poco ma ogni singolo giorno", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ogni quanto dovrei fare pause?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ogni volta che provo a fare un piano di studio a lungo termine finisco per non rispettarlo, come posso fare?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ha senso fare sessioni corte ma tutti i giorni secondo te", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sensei, quali strumenti o applicazioni consiglia per esercitarsi anche quando si è fuori casa?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Posso usare solo flashcard digitali?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come eviti di perdere la concentrazione?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non riesco a ricordare i kanji mi sembrano tutti uguali", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Vorrei sapere se è meglio concentrarsi prima sulla grammatica o sulla lettura dei testi semplici.", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanto tempo ci vuole per il N5?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sono molto entusiasta di questo percorso ma ho paura di accumulare troppe lacune, come posso procedere?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come posso organizzarmi meglio con loスケジュール della settimana", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Vorrei qualche suggerimento su come integrare l'ascolto nella mia routine quotidiana senza annoiarmi.", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Oggi ho studiato tre ore di fila sono felicissimo dei miei progressi", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non so se sto usando il metodo giusto per memorizzare i vocaboli, potrebbe darmi qualche dritta?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno sensei, avrei bisogno di qualche consiglio su come organizzare al meglio il mio tempo di studio giornaliero.", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Non riesco a memorizzare i kanji", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "I verbi irregolari sono troppo difficili", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Mi sento molto demotivato oggi", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "I kana mi confondono ancora adesso", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Mi sento super motivato oggi voglio imparare tutto il vocabolario possibile", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Mi sono accorto che studio passivamente senza elaborare bene i concetti, come posso correggere questo approccio?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Ho bisogno di un nuovo metodo", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi sento un po' frustrato perché i progressi mi sembrano così lenti, ha qualche consiglio per me?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Le sessioni di ripasso mi portano via troppo tempo, come posso renderle più efficienti?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che app consigli per ripassare le basi quando sono in giro", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "È meglio fare sessioni di studio brevi ma frequenti oppure una sola sessione molto lunga?", "category": "metodo_di_studio", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Che vuol dire 字引?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "non capiscoサドンデス mi aiuti?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "che significa 余程", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "potresti spiegarmi 月経", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "che vuol dire 腰掛け", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa vuol dire 分間?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusa il disturbo, sapresti dirmi cosa si intende con 又?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Vorrei chiedere un'informazione, potrei sapere cosa vuol dire 商用?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che significa スーパーバイザー?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Mi spieghi 崩壊?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa vuol dire 人前?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Significato di 行ってらっしゃい?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma 広範 che significa", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi dici il significato di 黴", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa significa 平面?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Che significa 生える?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "scusa il disturbo ma che significa コミュニケーション", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Salve, mi spiegherebbe gentilmente cosa vuol dire サンプラー?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Gentile tutor, mi potrebbe spiegare la parola 二?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spieghi meglio 良く", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Cos'è un 突風?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "越年 cosa significa esattamente", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "土耳古 cosa vuol dire?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi se le disturbo, vorrebbe dirmi per favore cosa significaオーバーヒート?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Puoi tradurmi受精?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Potrei chiederle cortesemente la traduzione e il significato di 日照?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "potresti dirmi il significato di 捻る", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa vuol dire 快い?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che significa la parola 陶芸?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spieghi 炊き出し", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Avrei un piccolo dubbio, potresti spiegarmi il significato di 反乱?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno sensei, mi potrebbe spiegare il significato di 解決策?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "頑固 che cosa vuol dire?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Cosa significa オートクチュール?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma 起立 che vuol dire", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "che roba è 再来", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi traduci 外郭?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Scusi il disturbo, saprebbe dirmi cosa significa la parola 備考?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ho letto 初出 ma non so cosa significhi", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "non ho capito 大綱 mi aiuti", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "cosa vuol dire 静けさ", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ciao, mi aiuteresti a capire cosa vuol dire esattamente 終わる?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Che vuol dire 家政?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ho trovato 独房 in un testo, che vuol dire?", "category": "parola", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Ripassiamo i vocaboli difficili?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ti dispiace se guardiamo gli errori che ho fatto", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma secondo te sto imparando qualcosa", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Prof, a che punto sono con i quiz?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Ho fatto molti sbagli?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "quanti sbagli ho fatto nei kanji", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "quali parole devo ripassare assolutamente", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ma ho fatto molti errori oggi?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Come vanno i miei progressi?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "quanto ho preso nel test di ieri", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "come vanno i miei punteggi", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Nei tuoi appunti non ho trovato questo argomento."}
+{"message": "Dimmi i miei voti nei test.", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi mandi le parole sbagliate?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Controlla i miei ultimi quiz.", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "possiamo rifare i quiz con gli errori", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "dammi un feedback sui miei ultimi test", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "volevo sapere se sto migliorando", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sto migliorando con il giapponese?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "controlliamo i miei risultati per favore", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Possiamo rivedere gli errori?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ci sono parole che devo ripetere?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quanti errori ho fatto oggi?", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "come sono andato nei quiz", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ripassiamo i vocaboli in cui sono andato male", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ho bisogno di ripassare i termini difficili", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "dimmi un po come sta andando il mio giapponese", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "rivediamo gli errori fatti prima di finire", "category": "progressi", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mettimi alla prova col lessico", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Voglio ripassare il lessico", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Un test di otto parole grazie", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Puoi testarmi adesso?", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "Interrogami sulle parole difficili", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ci siamo facciamo dieci domande di giapponese", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Verifichiamo la mia memoria?", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Controlla se ho studiato", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "facciamo un gioco mi chiedi i vocaboli", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "prof mi interroghi sul vocabolario per favore", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi fai un controllino sulle ultime lezioni", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Vorrei un test di dieci domande", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Dammi un test di grammatica", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Quiz veloce di cinque parole", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "iniziamo con le domande sui termini", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "dai proviamo con venti parole", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "posso fare un test di vocaboli adesso", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi spari qualche domanda di giapponese", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi fai una sfilza di domande", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Interrogazione sul capitolo uno", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi metti alla prova con il lessico di oggi", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Mi chiedi il significato?", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Facciamo un mini quiz", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "interrogazione lampo sui vocaboli please", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "hai tempo per un corsettino di vocaboli", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "dai fammi una verifica veloce", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "mi fai un quiz sulle parole nuove", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "posso avere un test di quindici parole", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "Esami di vocaboli, dai", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "Mi interroghi sui verbi?", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Fai un quiz di dieci parole", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "voglio allenarmi con i kanji mi fai un test", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "fammi un testino per vedere se ricordo tutto", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Test rapido di kanji", "category": "quiz", "route": "usa_tool", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "metto B perché mi sembra più logico", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 幻滅 (げんめつ)?\nA) stun\nB) disillusionment\nC) estrangement\nD) inside"}
+{"message": "secondo me è la B", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 尚更 (なおさら)?\nA) Western person\nB) still more\nC) public office\nD) Turkey"}
+{"message": "B mi sembra la più giusta", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 難易 (なんい)?\nA) home\nB) efforts\nC) to go through\nD) (relative) difficulty"}
+{"message": "allora io scelgo A", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 引き起こす (ひきおこす)?\nA) to cause\nB) whole (body)\nC) ankle\nD) construction"}
+{"message": "la risposta esatta è la C vero?", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 見っともない (みっともない)?\nA) shameful\nB) odd number\nC) rock wool\nD) coward"}
+{"message": "forse A?", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 八千代 (やちよ)?\nA) very long period\nB) primary cause\nC) structural alteration (of a building)\nD) Ryukyu"}
+{"message": "penso sia B", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 繁栄 (はんえい)?\nA) man\nB) to pity\nC) prosperity\nD) suitable age (esp. for marriage)"}
+{"message": "dico A", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa ファントム (ファントム)?\nA) to melt\nB) fertilized egg\nC) exhaustion\nD) phantom"}
+{"message": "D senza dubbio", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 白熱 (はくねつ)?\nA) alright\nB) white heat\nC) weak\nD) joining (a club, organization, etc.)"}
+{"message": "C al cento per cento", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 上がり (あがり)?\nA) semi-express train\nB) rise\nC) to harden\nD) New Hampshire"}
+{"message": "ma è la D?", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 紡ぐ (つむぐ)?\nA) health foods\nB) to spin\nC) low rates\nD) car"}
+{"message": "scelgo A", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 点字 (てんじ)?\nA) braille\nB) promotion\nC) evening glow\nD) is it?"}
+{"message": "per me è la D", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 辞表 (じひょう)?\nA) cooked rice\nB) page of a magazine\nC) letter of resignation\nD) same row"}
+{"message": "forse B, non so", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 指導者 (しどうしゃ)?\nA) downstream\nB) partial\nC) leader\nD) talented person"}
+{"message": "C sicuro", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 関西弁 (かんさいべん)?\nA) news\nB) reasoning\nC) Kansai dialect\nD) scholarly ability"}
+{"message": "questa è difficile ma dico C", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 後見 (こうけん)?\nA) private plan\nB) guardianship\nC) forced laugh\nD) education of gifted young people"}
+{"message": "forse è la D", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 得策 (とくさく)?\nA) every hour\nB) wild enthusiasm\nC) good policy\nD) truth"}
+{"message": "uhm B?", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 真ん中 (まんなか)?\nA) to press against\nB) middle\nC) year-end party\nD) change"}
+{"message": "B credo", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa お母さん (おかあさん)?\nA) socks\nB) mother\nC) cooling\nD) reader"}
+{"message": "non ci capisco niente però dico A", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 人相 (にんそう)?\nA) homosexuality\nB) looks\nC) army\nD) recognition"}
+{"message": "B o forse C?", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 助かる (たすかる)?\nA) catcher\nB) how many\nC) liquor tax\nD) to be saved"}
+{"message": "risposta C", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 今や (いまや)?\nA) marathon\nB) piece\nC) now (esp. in contrast to the past)\nD) sopping wet"}
+{"message": "D ma vado a caso", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 問題ない (もんだいない)?\nA) tool\nB) grasp (of the situation, meaning, etc.)\nC) the way there\nD) no problem"}
+{"message": "forse la A ma ho dubbi", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 保有 (ほゆう)?\nA) soft (esp. of softball, tennis, etc.)\nB) possession\nC) after (a long process)\nD) domestic duck"}
+{"message": "uhm direi C però ho un dubbio", "category": "risposta_quiz", "route": "usa_tool", "source": "synthetic", "previous": "Domanda: che cosa significa 忠臣 (ちゅうしん)?\nA) results\nB) seeing off and meeting on return\nC) loyal retainer\nD) ceiling"}
+{"message": "purtroppo sto male e devo saltare", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ci vediamo la prossima settimana", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Che bella giornata!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "La ringrazio davvero tanto per la lezione di oggi, è stata molto utile.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ti auguro una splendida serata, a presto!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buonasera! Purtroppo oggi sono un po' stanco dal lavoro.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Sono un po' stanco.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "grazie per il tempo che mi hai dedicato", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ci sentiamo mercoledì allora", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "buonasera sensei come sta", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Gentile insegnante, le mando un saluto affettuoso prima di staccare.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buongiorno maestro, spero che la sua giornata stia andando per il meglio.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "A venerdì prossimo.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "buon weekend", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Grazie per la lezione.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ti auguro una buona giornata", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Molte grazie per oggi.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ci sentiamo la settimana prossima, le auguro un buon fine settimana.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Ecco cosa ho trovato nel dizionario. Vuoi un quiz su queste parole?"}
+{"message": "La ringrazio ancora per la bellissima chiacchierata di oggi.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Salve, oggi qui a Milano c'è un tempo magnifico.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Salve!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Tutto a posto?", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buon pomeriggio, spero che abbia passato una buona festività.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Buon lavoro!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Tutto bene oggi?", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Esatto! Vuoi continuare con un'altra domanda?"}
+{"message": "grazie mille per la lezione", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Ci vediamo giovedì.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Grazie di tutto, apprezzo molto la sua pazienza con me.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Grazie mille!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Prego! Se vuoi possiamo ripassare le parole sbagliate."}
+{"message": "ci vediamo giovedì prossimo", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "ciao sensei", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Buona serata!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ciao e grazie di cuore", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "a presto", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Arrivederci!", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "grazie di tutto", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "sei stato gentilissimo oggi", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "Ciao! Sono il tuo tutor di giapponese: chiedimi una parola, un quiz o qualcosa dei tuoi appunti."}
+{"message": "Buongiorno tutor.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "Buon pomeriggio.", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "ho fatto tardi scusa", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
+{"message": "che bella giornata oggi", "category": "saluti_chiacchiera", "route": "rispondi", "source": "synthetic", "previous": "(nessuno)"}
