@@ -206,8 +206,10 @@ Test set of 58 messages, greedy decoding, Wilson 95% CI, exact McNemar on the sa
 |---|---|---|---|
 | Route accuracy | 16/58, 0.28 [0.18, 0.40] | 53/58, 0.91 [0.81, 0.96] | 55/58, 0.95 [0.86, 0.98] |
 | Valid JSON | 45/58 | 58/58 | 58/58 (schema-constrained) |
-| Median latency | 547 ms (T4) | 1,674 ms right after training; 851 ms reloaded; 776 ms merged (T4, later session) | 1,034 ms (from my PC) |
-| Cost per 1,000 requests | $0.071 | $0.093 merged ($0.184 with the 1,674 ms run) | $0.098 |
+| Median latency | 547 ms (T4) | 1,674 ms right after training; 851 ms reloaded; 772 ms merged (T4, later session) | 1,034 ms (from my PC) |
+| Cost per 1,000 requests | $0.071 (first-session latency) | $0.093 merged ($0.184 with the 1,674 ms run) | $0.098 |
+
+Latency medians are computed with `numpy.median` on the saved predictions. The Colab notebook's `summary()` printed the upper middle value (`lat[n // 2]`), 775.6 ms for the merged model; the reloaded run (~850 ms) was not saved, so only that value exists. The base model was not re-measured in the session of the merged model, so its cost ($0.071) uses its first-session latency and is not directly comparable with $0.093.
 
 - Fine-tuning taught the format and the policy: 39 messages right only with LoRA, 2 only with the
   base (p < 0.0001), +0.64 [+0.48, +0.78]. Training took 208 s ($0.02 at list price, $0 on Colab).
@@ -217,7 +219,7 @@ Test set of 58 messages, greedy decoding, Wilson 95% CI, exact McNemar on the sa
 - Writing the policy in the prompt did most of the work for Gemini: the cheap step comes first.
 - Latency is not comparable across Colab sessions. The 3x gap in the first session (547 vs 1,674 ms)
   is not explained by the adapter: reloaded in a later session, the same adapter took 851 ms
-  unmerged and 776 ms merged (same 58 routes), a saving of about 9%. My hypothesis (the unmerged
+  unmerged and 772 ms merged (same 58 routes), a saving of about 9%. My hypothesis (the unmerged
   adapter) was wrong as the main cause; I did not isolate the real one (model state right after
   training, or a shared T4). Not measured: the base model in the same session as the merged run.
 - Cost: at full utilisation a merged adapter on one T4 costs about as much as Gemini ($0.093 vs $0.098

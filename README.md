@@ -179,7 +179,7 @@ flowchart LR
 |---|---|---|---|
 | Route accuracy (95% CI) | 16/58 (0.18-0.40) | **53/58 (0.81-0.96)** | 55/58 (0.86-0.98) |
 | Valid JSON | 45/58 | 58/58 | 58/58 (schema) |
-| Median latency | 547 ms, T4 | 776 ms merged, T4 (1,674 ms right after training) | 1,034 ms, network |
+| Median latency | 547 ms, T4 | 772 ms merged, T4 (1,674 ms right after training) | 1,034 ms, network |
 | Cost per 1,000 requests | $0.071 | $0.093 merged | $0.098 |
 
 LoRA vs base: p < 0.0001. LoRA vs Gemini: p = 0.63 (no evidence of a difference; n = 58).
@@ -191,7 +191,7 @@ Costs: Gemini 3.5 Flash-Lite at $0.30 / $2.50 per million input / output tokens;
 
 Limitations: synthetic training data (label noise checked on a sample, finetune/LABELING.md);
 58 test messages, so small differences are invisible; local and API latencies come from different
-hardware, and local latency varies between Colab sessions (same adapter: 1,674, 851 and 776 ms),
+hardware, and local latency varies between Colab sessions (same adapter: 1,674, 851 and 772 ms),
 so the comparison is indicative; the base model was not re-measured in the merged run's session;
 the forgetting probe is 3 prompts; the test set was drafted with an assistant and reviewed by me.
 
