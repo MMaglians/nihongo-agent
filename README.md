@@ -158,6 +158,47 @@ Notes:
 - The cost is an estimate (token counts times the list price, 0.30 $ / 2.50 $ per million input / output tokens; query embeddings not counted). The real cost on the free tiers is 0 $.
 - Protections: access token (fail closed), 10 requests per minute, 1,000-character limit, heuristic prompt injection filter, minimized JSON logs. See [DECISIONS.md](DECISIONS.md), decisions 24 to 30.
 
+## Router fine-tuning experiment (v0.5.0)
+
+**Question:** can a 0.6B open model, fine-tuned with LoRA on a free GPU, replace the Gemini call
+that routes every message? The v1 router failed 3 messages because of a rule the prompt did not
+state (conjugated verbs and lesson topics go to the notes).
+
+```mermaid
+flowchart LR
+  P[LABELING.md policy] --> G[Gemini: 600 synthetic messages by category]
+  G --> C[dedup + contamination checks] --> T[503 train / 58 val]
+  H[58 hand-written test messages, frozen] --> E
+  T --> L[Qwen3-0.6B + LoRA r=16, TRL on a Colab T4, MLflow]
+  L --> E[same prompt, same 58 messages]
+  B[Qwen3-0.6B base] --> E
+  A[Gemini 3.5 Flash-Lite] --> E
+```
+
+| | Base | + LoRA | Gemini |
+|---|---|---|---|
+| Route accuracy (95% CI) | 16/58 (0.18-0.40) | **53/58 (0.81-0.96)** | 55/58 (0.86-0.98) |
+| Valid JSON | 45/58 | 58/58 | 58/58 (schema) |
+| Median latency | 547 ms, T4 | 776 ms merged, T4 (1,674 ms right after training) | 1,034 ms, network |
+| Cost per 1,000 requests | $0.071 | $0.093 merged | $0.098 |
+
+LoRA vs base: p < 0.0001. LoRA vs Gemini: p = 0.63 (no evidence of a difference; n = 58).
+Training: 208 s on a free T4, 10.1M trainable parameters (1.7%), peak GPU memory 2.2 GB.
+**Decision: Gemini stays** (see DECISIONS.md, 35, "When fine-tuning is worth it").
+
+Costs: Gemini 3.5 Flash-Lite at $0.30 / $2.50 per million input / output tokens; a T4 at $0.35/h
+(GPU only), read on 2026-12-11. The local cost assumes a full GPU and one request at a time.
+
+Limitations: synthetic training data (label noise checked on a sample, finetune/LABELING.md);
+58 test messages, so small differences are invisible; local and API latencies come from different
+hardware, and local latency varies between Colab sessions (same adapter: 1,674, 851 and 776 ms),
+so the comparison is indicative; the base model was not re-measured in the merged run's session;
+the forgetting probe is 3 prompts; the test set was drafted with an assistant and reviewed by me.
+
+Reproduce: `finetune/generate_router_data.py` → `finetune/build_router_dataset.py` →
+`finetune/router_lora.ipynb` (Colab) → `finetune/run_gemini_router.py` → `ai-lab/notebooks/eval_report.ipynb`.
+The adapter is not published (kept on my Google Drive).
+
 ## Quick start
 Requirements: Python 3.12+, [uv](https://docs.astral.sh/uv/), a Gemini API key (free tier).
 ```bash
@@ -484,7 +525,7 @@ nihongo-agent/
 ```
 
 ## Data and acknowledgements
-This package uses the JMdict dictionary data. These files are the property of the
+- This package uses the JMdict dictionary data. These files are the property of the
 Electronic Dictionary Research and Development Group (EDRDG) and are used in conformance
 with the Group's [licence](https://www.edrdg.org/edrdg/licence.html)
 (Creative Commons Attribution-ShareAlike 4.0). See the
@@ -494,6 +535,8 @@ The dictionary file is not included in this repository: `scripts/fetch_jmdict.py
 pinned release (3.6.2+20261026175559), checks its SHA-256 checksum and writes a slim copy without
 the fields the agent does not use (384 MB to 238 MB), so that it fits in the 512 MB of the hosted
 service.
+- `finetune/dataset/`: synthetic messages generated with Gemini; they contain words sampled from JMdict (EDRDG, CC BY-SA 4.0), so the dataset files are released under CC BY-SA 4.0 (the code stays MIT).
+- Base model for the router experiment: Qwen3-0.6B (Apache-2.0).
 
 **My notes are private.** The handwritten notebook, its PDF export, the transcripts, the notes index, the progress database and the full evaluation results are not in this repository and are excluded by `.gitignore` (`raw_notes/`, `notes_draft/`, `notes/`, `data/`, `logs/`). `eval/results_v1.json` replaces the answers that quote my notes with a placeholder. The notes are sent to the Gemini API for transcription and embeddings; under the Gemini API Additional Terms (read on 2026-10-30), for users in the EEA prompts and responses are not used to improve Google's products.
 Course materials I studied from (Marugoto, The Japan Foundation) are not included or indexed: their terms allow personal use only.

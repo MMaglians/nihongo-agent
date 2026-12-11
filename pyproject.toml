@@ -1,6 +1,6 @@
 [project]
 name = "nihongo-agent"
-version = "0.4.0"
+version = "0.5.0"
 description = "Japanese-learning tutor agent: LangGraph router, RAG over handwritten notes, progress memory (Gemini API), Docker and Azure services (local emulators)"
 readme = "README.md"
 authors = [
