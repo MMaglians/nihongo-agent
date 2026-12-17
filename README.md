@@ -5,10 +5,14 @@ A Japanese-learning tutor agent on the Gemini API, built in two versions: v0 is 
 tool-calling loop (no agent framework) with a JMdict dictionary tool and a vocabulary quiz tool;
 v1 puts that loop inside a LangGraph graph with a router, RAG over my handwritten notes and persistent quiz progress.
 
-**Status:** v0.4.0. The v1 agent is now an HTTP service (FastAPI) with an access token, light
-guardrails and structured JSON logs. The same image runs on Render (free tier) and, locally, next
-to emulators of two Azure services (Blob Storage and Cosmos DB). No Azure subscription was used:
-the target cloud architecture is designed and costed, not deployed (see [Deployed on Render](#deployed-on-render-v040) and [Azure services, run locally](#azure-services-run-locally-v030)).
+**Status:** v0.5.0. The v1 agent is an HTTP service (FastAPI) with an access token, light
+guardrails and structured JSON logs. The image ran on Render (free tier; the service was deleted
+on 2026-12-04, the demo video remains) and runs locally next to emulators of two Azure services
+(Blob Storage and Cosmos DB). No Azure subscription was used: the target cloud architecture is
+designed and costed, not deployed (see [Deployed on Render](#deployed-on-render-v040) and
+[Azure services, run locally](#azure-services-run-locally-v030)). v0.5.0 adds a fine-tuning
+experiment on the router: LoRA matches Gemini in quality, but Gemini stays (see
+[Router fine-tuning experiment](#router-fine-tuning-experiment-v050)).
 
 ## Problem
 When I study, I search the web for readings, meanings and explanations, but jumping between sites is tiring and, as a learner, I cannot easily tell which answer to trust, so it slows me down instead of helping. Dictionary tools such as Jisho already handle lookup well, so the goal is not a better dictionary: it is a study companion that I can talk to in plain language, that quizzes me in the same conversation and that, in later versions, will use my own notes and my own progress (what I got wrong, what I have not seen yet).
