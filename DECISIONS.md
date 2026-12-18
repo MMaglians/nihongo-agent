@@ -173,8 +173,7 @@ personal material. Consequence: answers about notes on the hosted service show t
 real notebook.
 
 ## 31. The router as the fine-tuning target
-The v1 eval had 3 router errors, all from an unwritten rule: conjugated verbs and lesson topics go
-to the notes, because the dictionary only has dictionary forms. A narrow task with a fixed JSON
+The v1 eval had 3 routing failures, all from a rule I had never written down: conjugated verbs and lesson topics go to the notes, because the dictionary only has dictionary forms. A narrow task with a fixed JSON
 output and an automatic metric, where examples can teach a behaviour (not knowledge). Rejected:
 fine-tuning the quiz generator, which code already makes correct by construction.
 
