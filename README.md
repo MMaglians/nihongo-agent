@@ -334,12 +334,7 @@ API latency on the day than the design, and model drift between runs is also pos
 
 **Error analysis.** All 3 failures are notes questions that do not mention the notes
 ("How do you say the days of the week in Japanese?", "What does 読みます mean?",
-"What is the translation of 覚えます?"): the router sent them to the dictionary branch, which is a reasonable reading of the question. They are flaws of my test set, not of the router. Excluding
-them, route and answer are 25/25 (95% CI 0.87-1.00); both numbers are reported, the questions were
-not changed after the run. In one of the three the model also answered from its own knowledge
-without saying so, against its instructions. On the notes questions that do mention the notes, 3/3
-were answered from the notes and 2/2 absent topics were refused. A chunking bug was also found during error analysis: headings placed right after the page markers were not detected, so citations show the file name instead of the section. Fixed in
-this release (`load_chunks`); the notes questions were re-run after the fix in v0.3.0 (backend comparison): 5/8, as before..
+"What is the translation of 覚えます?"): the router sent them to the dictionary branch, which is a reasonable reading of the question. The cause is a rule I had never written down: conjugated forms and lesson topics belong to the notes, because the dictionary only has dictionary forms. Without that rule the router's reading is reasonable; the rule is now written in finetune/LABELING.md (decision 31). Excluding them, route and answer are 25/25 (95% CI 0.87-1.00); both numbers are reported, the questions were not changed after the run. In one of the three the model also answered from its own knowledge without saying so, against its instructions. On the notes questions that do mention the notes, 3/3 were answered from the notes and 2/2 absent topics were refused. A chunking bug was also found during error analysis: headings placed right after the page markers were not detected, so citations show the file name instead of the section. Fixed in this release (`load_chunks`); the notes questions were re-run after the fix in v0.3.0 (backend comparison): 5/8, as before.
 
 **Transcription quality** on 20 reviewed pages (of 147): 15 misreadings corrected (0.75 per page),
 all of them flagged by the model among its 20 doubts (2 false alarms). In my own notes I corrected
